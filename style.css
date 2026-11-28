@@ -1,14 +1,35 @@
+:root {
+  color-scheme: light;
+}
+
 html,
 body {
   margin: 0;
   padding: 0;
   background: #ffffff;
   color: #000000;
-  overflow-x: hidden;
 }
 
 body {
   font-family: serif;
   font-size: 4mm;
-  line-height: 1.4;
+    line-height: 1.4;
+}
+
+p {
+  margin: 0;
+  padding: 2mm;
+}
+
+.box {
+  position: fixed;
+  top: 96%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 4mm 6mm;
+}
+
+.box a {
+  color: #000000;
+  text-decoration: none;
 }
